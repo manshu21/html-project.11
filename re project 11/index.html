@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thala 7 Shoe Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Thala <span>7.</span></div>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">
+          <select id="brand" name="brand">
+            <option value="">Brand</option>
+            <option value="nike">Nike</option>
+            <option value="adidas">Adidas</option>
+            <option value="puma">Puma</option>
+            <option value="reebok">Reebok</option>
+            <option value="converse">Converse</option>
+          </select>
+        </a>
+        <a href="#">
+          <select id="More" name="More">
+            <option value="">More</option>
+            <option value="Cart info">Cart info</option>
+            <option value="Cart value">Cart value</option>
+          </select>
+        </a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <input type="text" placeholder="Search" />
+        <input class="cart" typr="text" placeholder="🛒 0" />
+        <img src="image.png" class="profile" />
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h5>SEVEN</h5>
+
+        <h1>
+          7!! Thala For <br />
+          a <span>Reason!</span>
+        </h1>
+
+        <p>
+          Lorem ipsum dolor sit amet consectetur <br />
+          adipisicing elit. Nostrum praesentium officiis <br />commodi magnam
+          nam alias!.
+        </p>
+
+        <button>Shop Now</button>
+      </div>
+
+      <div class="hero-img">
+        <img src="image1.jpg" />
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <h3><i class="fa-brands fa-rocketchat"></i>2k+</h3>
+        <p>Reviews</p>
+      </div>
+
+      <div class="stat">
+        <h3><i class="fa-solid fa-people-group"></i>30k+</h3>
+        <p>Customers</p>
+      </div>
+
+      <div class="stat">
+        <h3><i class="fa-regular fa-star"></i>High</h3>
+        <p>Quality</p>
+      </div>
+
+      <div class="stat">
+        <h3><i class="fa-solid fa-ranking-star"></i>4.5/5</h3>
+        <p>Rating</p>
+      </div>
+    </section>
+    <section class="product-page">
+      <div class="product-container">
+        <!-- LEFT SIDE -->
+
+        <div class="product-gallery">
+          <div class="product-main-img">
+            <img src="image2.png" />
+          </div>
+
+          <div class="product-thumbnails">
+            <img src="image3.png" />
+            <img src="image4.png" />
+            <img src="image5.png" />
+            <img src="image2.png" />
+            <img src="image6.png" />
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="product-info">
+          <h1 class="product-title">
+            Seven By M.S.Dhoni Women's Hogun Multi-Color Running Shoes
+          </h1>
+
+          <p class="product-desc">
+            For exceptional fit, feel and smooth transitions get going with
+            these dual mid sole technology shoes constructed with molded EVS
+            sock liner, gel at heel area, rubber outsole, fused upper and
+            breathable...
+          </p>
+
+          <div class="product-price-row">
+            <span class="product-price">₹1,334</span>
+
+            <div class="product-save">
+              Save 12%
+              <p>Inclusive of all Taxes</p>
+            </div>
+          </div>
+
+          <div class="product-cart-row">
+            <select class="product-qty">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+
+            <button class="product-cart-btn">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cart-page">
+      <h1 class="cart-title">Shopping Cart</h1>
+
+      <div class="cart-container">
+        <!-- LEFT SIDE -->
+
+        <div class="cart-items">
+          <div class="cart-header">
+            <span>Product</span>
+            <span>Quantity</span>
+            <span>Price</span>
+          </div>
+
+          <div class="cart-item">
+            <span class="cart-product">Seven By M.S.Dhoni Women's Shoes</span>
+
+            <div class="cart-qty">
+              <button>-</button>
+              <span>1</span>
+              <button>+</button>
+            </div>
+
+            <span class="cart-price">₹4,999</span>
+
+            <span class="cart-remove">×</span>
+          </div>
+
+          <div class="cart-item">
+            <span class="cart-product">Seven By M.S.Dhoni Women's Shoes</span>
+
+            <div class="cart-qty">
+              <button>-</button>
+              <span>1</span>
+              <button>+</button>
+            </div>
+
+            <span class="cart-price">₹4,999</span>
+
+            <span class="cart-remove">×</span>
+          </div>
+
+          <div class="cart-item">
+            <span class="cart-product">Seven By M.S.Dhoni Women's Shoes</span>
+
+            <div class="cart-qty">
+              <button>-</button>
+              <span>1</span>
+              <button>+</button>
+            </div>
+
+            <span class="cart-price">₹4,999</span>
+
+            <span class="cart-remove">×</span>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="cart-summary">
+          <div class="cart-coupon">
+            <p class="coupon-code">Enter Coupon Code</p>
+            <input type="text" placeholder="COUPON CODE" />
+            <button>Apply Coupon</button>
+          </div>
+
+          <div class="cart-totals">
+            <div>
+              <span>Sub Total</span>
+              <span>₹4,700</span>
+            </div>
+
+            <div>
+              <span>Taxes(if applicable)</span>
+              <span>₹199</span>
+            </div>
+
+            <div>
+              <span>Discount</span>
+              <span>₹0</span>
+            </div>
+
+            <hr />
+
+            <div class="cart-final">
+              <span>Total</span>
+              <span>₹4,999</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="cart-pay-btn">Pay Now ₹4,999</button>
+
+      <div class="cart-continue">← Continue Shopping</div>
+    </section>
+
+    <section class="checkout-page">
+      <div class="checkout-container">
+        <!-- LEFT SIDE -->
+
+        <div class="checkout-left">
+          <h2 class="checkout-heading">Checkout</h2>
+
+          <h3 class="checkout-subtitle">Contact Details</h3>
+
+          <input type="email" class="checkout-input" placeholder="Email ID" />
+
+          <h3 class="checkout-subtitle">Payment</h3>
+
+          <div class="checkout-payment-methods">
+            <div class="checkout-method active">
+              <i class="fa-regular fa-credit-card"></i> <br />Card
+            </div>
+            <div class="checkout-method">
+              <i class="fa-solid fa-bitcoin-sign"></i> <br />Crypto
+            </div>
+            <div class="checkout-method">
+              <i class="fa-solid fa-building-columns"></i> <br />Bank
+            </div>
+            <div class="checkout-method">
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+          </div>
+
+          <div class="checkout-card-form">
+            <input
+              type="text"
+              class="checkout-input"
+              placeholder="Card Number"
+            />
+
+            <div class="checkout-row">
+              <input type="text" class="checkout-input" placeholder="MM/YY" />
+              <input type="text" class="checkout-input" placeholder="CVC" />
+            </div>
+
+            <div class="checkout-row">
+              <select class="checkout-input">
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+              </select>
+
+              <input type="text" class="checkout-input" placeholder="ZIP" />
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="checkout-summary">
+          <h2 class="checkout-summary-title">Order Summary</h2>
+
+          <div class="checkout-coupon">
+            <input type="text" placeholder="COUPON CODE" />
+            <button>Apply Coupon</button>
+          </div>
+
+          <div class="checkout-totals">
+            <div>
+              <span>Sub Total</span>
+              <span>₹4,700</span>
+            </div>
+
+            <div>
+              <span>Taxes(if applicable)</span>
+              <span>₹199</span>
+            </div>
+
+            <div>
+              <span>Discount</span>
+              <span>₹0</span>
+            </div>
+
+            <hr />
+
+            <div class="checkout-final">
+              <span>Total</span>
+              <span>₹4,999</span>
+            </div>
+          </div>
+
+          <button class="checkout-pay-btn">Pay Now ₹4,999</button>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
